@@ -1,0 +1,30 @@
+{
+  "concepto_analizado": "Identidad personal",
+  "analisis_atomico_analitico": {
+    "descomposicion_moore_russell": "La identidad personal se descompone en constituyentes como la continuidad psicológica, la memoria, la conciencia y la experiencia subjetiva. Su estructura proposicional implica la relación entre un individuo y su persistencia a lo largo del tiempo.",
+    "condiciones_necesarias_y_suficientes": "La identidad personal es necesaria si un individuo mantiene una continuidad psicológica y suficiente si, además, conserva su memoria y conciencia de sí mismo."
+  },
+  "genealogia_y_giros": {
+    "rastreo_etimologico_historico": "El concepto de identidad personal evoluciona desde la filosofía antigua, pasando por la modernidad con Locke y su énfasis en la memoria, hasta la postmodernidad con críticas a la noción de un yo coherente.",
+    "rupturas_y_giros_semanticos": "La identidad personal sufre quiebres significativos con la introducción del psicoanálisis de Freud, la crítica postestructuralista de la identidad fija y la teoría de la performatividad de Butler."
+  },
+  "casuistica_y_experimentos_mentales": {
+    "casos_paradigmaticos": "Un ejemplo claro es el de un individuo que, a pesar de cambios físicos o experienciales, mantiene su sentido de identidad a lo largo del tiempo.",
+    "casos_limite_y_tipo_gettier": "Un escenario complejo es el de un paciente con amnesia que, aunque pierde su memoria, conserva habilidades y preferencias, cuestionando la relación entre memoria y identidad."
+  },
+  "impugnaciones_y_contraargumentos": [
+    {
+      "escuela_u_objeto": "Deconstrucción Derridiana",
+      "argumento_de_la_objecion": "Derrida argumentaría que la identidad personal es inherentemente inestable y contradictoria, ya que se basa en la diferida presencia de un yo que nunca puede ser completamente presente."
+    },
+    {
+      "escuela_u_objeto": "Escepticismo de la Vaguedad",
+      "argumento_de_la_objecion": "El escepticismo de la vaguedad cuestionaría la claridad y precisión del concepto de identidad personal, sugiriendo que sus bordes son inherentemente borrosos y sujetos a interpretación."
+    }
+  ],
+  "estado_actual_del_debate": {
+    "corrientes_vanguardia": "El concepto de identidad personal se encuentra en el centro del debate en corrientes como la filosofía de la mente, el realismo especulativo y la teoría crítica de la identidad.",
+    "indice_entropia_conceptual": 8,
+    "sintesis_conclusion": "La identidad personal es un concepto altamente disputado y complejo, cuya definición y naturaleza siguen siendo objeto de debate en la filosofía contemporánea. Aunque se han propuesto varias teorías para explicar su naturaleza, ninguna ha logrado una aceptación universal. Por lo tanto, el concepto de identidad personal requiere una continua reevaluación y refinamiento en el contexto de las ciencias cognitivas y sociales."
+  }
+}

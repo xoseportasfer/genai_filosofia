@@ -1,0 +1,57 @@
+{
+  "diagnostico_metafisico": "La postura evaluada concibe la relación entre las leyes de la naturaleza y la capacidad de actuar de otro modo como compatible con el determinismo físico, siempre y cuando las acciones sean el resultado de procesos de deliberación interna y deseos de segundo orden. Esto implica que la libertad no se ve afectada por la determinación causal del universo físico. La capacidad de actuar de acuerdo con nuestros propios procesos internos es lo que define la libertad, más allá de la posibilidad de elegir alternativas ontológicas. La noción de libertad se mantiene intacta porque nuestras acciones reflejan quiénes elegimos ser, incluso si la posibilidad de elegir de otra manera es solo una ilusión.",
+  "clasificacion_espectro": {
+    "posicion_principal": "Compatibilismo Clásico",
+    "justificacion_clasificacion": "Esta postura se alinea con el compatibilismo clásico porque sostiene que la libertad y el determinismo son compatibles, siempre y cuando las acciones sean el resultado de procesos internos de deliberación y deseos. La libertad se define en términos de la ausencia de coacción externa y la capacidad de actuar de acuerdo con nuestros propios procesos internos, más que en términos de la capacidad de elegir alternativas ontológicas. La compatibilidad entre libertad y determinismo se basa en la idea de que la libertad se mantiene intacta siempre y cuando nuestras acciones sean el resultado de nuestros propios procesos internos.",
+    "definicion_libertad_presupuesta": "La definición implícita de libertad que usa el autor es la capacidad de actuar de acuerdo con nuestros propios procesos internos de deliberación y deseos de segundo orden, sin coacción externa."
+  },
+  "compromisos_metafisicos_implicitos": [
+    {
+      "concepto": "Causalidad no física",
+      "estado_compromiso": "Rechazado",
+      "explicacion": "La postura evaluada rechaza la idea de causalidad no física porque acepta que el universo físico está regido por leyes causales estrictas. Esto implica que todos los eventos, incluyendo los procesos internos de deliberación y deseos, están determinados por eventos del pasado antecedente."
+    },
+    {
+      "concepto": "Indeterminismo cuántico macroscópico",
+      "estado_compromiso": "Rechazado",
+      "explicacion": "La postura evaluada también rechaza el indeterminismo cuántico macroscópico porque sostiene que el universo físico está regido por leyes causales estrictas, lo que implica que todos los eventos están determinados."
+    },
+    {
+      "concepto": "Clausura causal del universo",
+      "estado_compromiso": "Presupuesto",
+      "explicacion": "La postura evaluada presupone la clausura causal del universo porque acepta que el universo físico está regido por leyes causales estrictas, lo que implica que todos los eventos están determinados por eventos del pasado antecedente."
+    },
+    {
+      "concepto": "Principio de Posibilidades Alternativas (PAP)",
+      "estado_compromiso": "Rechazado",
+      "explicacion": "La postura evaluada rechaza el Principio de Posibilidades Alternativas (PAP) porque sostiene que la libertad no requiere la capacidad de elegir alternativas ontológicas. La libertad se define en términos de la capacidad de actuar de acuerdo con nuestros propios procesos internos, más que en términos de la capacidad de elegir alternativas."
+    }
+  ],
+  "estres_argumentos_estandar": [
+    {
+      "argumento_test": "Argumento de las Consecuencias de van Inwagen",
+      "nivel_resistencia": "Neutral",
+      "dictamen_logico": "La postura evaluada puede sortear este argumento porque sostiene que la libertad no requiere la capacidad de elegir alternativas ontológicas. La libertad se define en términos de la capacidad de actuar de acuerdo con nuestros propios procesos internos, lo que implica que la libertad se mantiene intacta incluso si no hay alternativas ontológicas posibles."
+    },
+    {
+      "argumento_test": "Argumento de la Suerte (Luck Argument)",
+      "nivel_resistencia": "Vulnerable",
+      "dictamen_logico": "La postura evaluada es vulnerable a este argumento porque sostiene que la libertad se define en términos de la capacidad de actuar de acuerdo con nuestros propios procesos internos. Sin embargo, si la suerte o el azar juegan un papel en la determinación de nuestros procesos internos, entonces la libertad puede verse afectada."
+    },
+    {
+      "argumento_test": "Dilema de Hume (Determinismo vs Azar)",
+      "nivel_resistencia": "Inmune",
+      "dictamen_logico": "La postura evaluada es inmune a este dilema porque sostiene que la libertad es compatible con el determinismo. La libertad se define en términos de la capacidad de actuar de acuerdo con nuestros propios procesos internos, lo que implica que la libertad se mantiene intacta incluso si el universo está regido por leyes causales estrictas."
+    },
+    {
+      "argumento_test": "Casos tipo Frankfurt (Responsabilidad sin PAP)",
+      "nivel_resistencia": "Inmune",
+      "dictamen_logico": "La postura evaluada es inmune a este argumento porque sostiene que la libertad no requiere la capacidad de elegir alternativas ontológicas. La libertad se define en términos de la capacidad de actuar de acuerdo con nuestros propios procesos internos, lo que implica que la libertad se mantiene intacta incluso si no hay alternativas ontológicas posibles."
+    }
+  ],
+  "informe_solidez": {
+    "puntuacion_coherencia": 8,
+    "veredicto_epistemico": "La postura evaluada es sólida y coherente en términos de su compatibilidad con el determinismo físico y su definición de libertad en términos de la capacidad de actuar de acuerdo con nuestros propios procesos internos. Sin embargo, puede ser vulnerable a críticas relacionadas con la suerte o el azar en la determinación de nuestros procesos internos.",
+    "coste_ontologico": "La postura evaluada acepta el costo ontológico de rechazar la idea de causalidad no física y el indeterminismo cuántico macroscópico, lo que implica que todos los eventos están determinados por eventos del pasado antecedente."
+  }
+}

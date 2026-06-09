@@ -1,0 +1,40 @@
+{
+  "evaluacion_epistemica": "El argumento presentado carece de solidez epistémica debido a la presencia de falacias informales que afectan directamente la validez de la conclusión. La crítica a la personalidad del profesor de ética y la inferencia errónea sobre la justicia social basada en una sola variable económica debilitan significativamente el argumento. Además, la comparación con un hecho científico indiscutible como el calentamiento solar en verano es un intento de legitimar una conclusión cuestionable mediante un recurso retórico no pertinente.",
+  "silogismo_origen": {
+    "premisas": [
+      "El profesor de ética es huraño y trata fríamente a sus colegas",
+      "La desigualdad económica disminuye en la ciudad",
+      "Una sociedad justa reduce la desigualdad económica"
+    ],
+    "conclusion": "La sociedad actual es perfectamente justa"
+  },
+  "falacias_detectadas": [
+    {
+      "tipo_falacia": "Informal",
+      "nombre_falacia": "Ad Hominem",
+      "evidencia_literal": "El célebre profesor de ética que defiende el altruismo no puede tener razón en sus teorías sobre la justicia social, puesto que todos sabemos que es un hombre huraño que trata fríamente a sus colegas",
+      "refutacion_logica": "Atacar la personalidad o el carácter del que presenta una teoría en lugar de evaluar la teoría en sí misma es una violación de las reglas de la argumentación lógica, ya que la validez de una idea debe juzgarse por su contenido y no por quién la propone",
+      "alcance_daño": "Invalida todo el argumento"
+    },
+    {
+      "tipo_falacia": "Informal",
+      "nombre_falacia": "Falsa equivalencia",
+      "evidencia_literal": "Negar esto es como negar que el sol calienta la tierra en verano",
+      "refutacion_logica": "Comparar una conclusión cuestionable con un hecho científico indiscutible para darle una apariencia de certeza absoluta es engañoso y no contribuye a la validez del argumento",
+      "alcance_daño": "Invalida la presentación retórica del argumento"
+    },
+    {
+      "tipo_falacia": "Informal",
+      "nombre_falacia": "Petitio Principii",
+      "evidencia_literal": "si una sociedad es verdaderamente justa, la desigualdad económica se reduce sensiblemente; por lo tanto, dado que vemos que la desigualdad está disminuyendo en nuestra ciudad este año, podemos concluir con total certeza matemática que ya vivimos en una sociedad perfectamente justa",
+      "refutacion_logica": "El argumento asume que la reducción de la desigualdad económica es suficiente para concluir que una sociedad es justa, lo cual es una simplificación excesiva y no considera otros factores importantes para la justicia social",
+      "alcance_daño": "Invalida solo una premisa secundaria"
+    }
+  ],
+  "recursos_retoricos_legitimos": [],
+  "reconstruccion_valida": {
+    "texto_depurado": "Una sociedad justa se caracteriza por múltiples factores, incluyendo la reducción de la desigualdad económica. Aunque la disminución de la desigualdad en nuestra ciudad es un paso positivo, no es el único indicador de justicia social. Para evaluar la justicia de una sociedad, debemos considerar una amplia gama de criterios, incluyendo el acceso a la educación, la salud, la igualdad de oportunidades y la protección de los derechos humanos.",
+    "conclusion_se_sostiene": "No",
+    "analisis_post_depuracion": "Una vez eliminadas las falacias y los recursos retóricos engañosos, el argumento original no se sostiene. La justicia social es un concepto complejo que no puede reducirse a una sola variable como la desigualdad económica. La conclusión de que vivimos en una sociedad perfectamente justa no se puede derivar legítimamente de los datos proporcionados."
+  }
+}

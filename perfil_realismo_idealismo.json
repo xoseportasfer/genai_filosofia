@@ -1,0 +1,32 @@
+{
+  "sinopsis_epistemica": "El autor presenta una visión idealista y constructivista de la realidad física, pero adopta un enfoque realista y objetivista en cuanto a la verdad matemática y moral.",
+  "perfil_numerico_espectro": {
+    "realismo_metafisico": -3,
+    "realismo_cientifico": -4,
+    "realismo_moral": 4,
+    "realismo_matematico": 5
+  },
+  "desglose_por_dominios": {
+    "dominio_metafisico": {
+      "clasificacion": "Idealismo Trascendental",
+      "argumentos_aislados": "La realidad física es una proyección fenoménica que depende de las estructuras a priori de la conciencia.",
+      "comparacion_estandar": "Se alinea con la visión de Kant, pero con un enfoque más radical en la dependencia de la realidad respecto a la conciencia."
+    },
+    "dominio_cientifico": {
+      "clasificacion": "Instrumentalismo",
+      "argumentos_aislados": "Las partículas subatómicas y campos de fuerza son modelos matemáticos e instrumentalistas creados por la mente.",
+      "comparacion_estandar": "Se relaciona con el debate contemporáneo sobre el instrumentalismo, similar a la visión de van Fraassen."
+    },
+    "dominio_moral": {
+      "clasificacion": "Realismo Moral",
+      "argumentos_aislados": "El Bien y las leyes de la moralidad son formas puras e inteligibles que existen con total independencia de las contingencias materiales.",
+      "comparacion_estandar": "Se alinea con la visión de Platón y otros realistas morales, como Moore y Korsgaard."
+    },
+    "dominio_matematico": {
+      "clasificacion": "Platonismo Matemático",
+      "argumentos_aislados": "Las verdades eternas de la geometría y la lógica poseen un ser absoluto y objetivo, independiente del ser humano.",
+      "comparacion_estandar": "Se relaciona con la visión de Gödel y otros platonistas matemáticos, como Quine y Brouwer."
+    }
+  },
+  "diagnostico_perfil_ontologico": "El autor presenta una ontología híbrida, con un enfoque idealista y constructivista en la realidad física, pero realista y objetivista en la verdad matemática y moral. Esta combinación refleja una visión compleja y matizada de la realidad, que busca equilibrar la dependencia de la conciencia con la objetividad de las verdades eternas. La solidez epistémica general del autor se ve reforzada por su capacidad para integrar diferentes perspectivas filosóficas en una visión coherente y consistente."
+}

@@ -1,0 +1,25 @@
+{
+  "diagnostico_sistema_moral": "El sistema moral presentado se basa en una Deontología fragmentada, con un fuerte énfasis en la santidad de la vida humana, pero con excepciones significativas que generan inconsistencias. La arquitectura general del sistema muestra una tendencia a aplicar dobles estándares y a justificar acciones que, en principio, deberían ser rechazadas según sus propios preceptos. El grado general de consistencia epistémica es bajo debido a estas contradicciones.",
+  "inconsistencias_detectadas": [
+    {
+      "tipologia_fallo": "Doble Estándar (Asimetría de Actor)",
+      "principios_en_colision": "La santidad de la vida humana vs. la justificación de la pena de muerte y el bombardeo preventivo de ciudades extranjeras",
+      "analisis_de_coherencia": "El sistema no puede sostener simultáneamente la idea de que la vida humana es absolutamente sagrada y la justificación de quitar vidas humanas bajo ciertas circunstancias, especialmente cuando se aplican dobles estándares basados en la nacionalidad o el estatus de la persona. Esto viola el principio de universalización y muestra un sesgo de endogrupo/exogrupo.",
+      "propuesta_de_resolucion": "Para salvar la consistencia, sería necesario reevaluar y jerarquizar los principios, posiblemente subordinando la justificación de la pena de muerte y el bombardeo preventivo a un principio más amplio de protección de la vida humana, o redefinir el alcance del valor de la vida para que sea aplicable de manera universal y sin excepciones arbitrarias."
+    },
+    {
+      "tipologia_fallo": "Excepción Ad Hoc No Justificada",
+      "principios_en_colision": "La oposición al aborto y la eutanasia vs. el apoyo a la pena de muerte",
+      "analisis_de_coherencia": "La justificación para oponerse al aborto y la eutanasia se basa en la santidad de la vida, pero no se aplica de la misma manera cuando se trata de la pena de muerte, lo que sugiere una excepción ad hoc. Esto indica una falta de coherencia en la aplicación de los principios morales.",
+      "propuesta_de_resolucion": "Sería necesario revisar las justificaciones para cada posición y asegurarse de que se aplican de manera consistente con el principio general de santidad de la vida, o proporcionar una justificación clara y no arbitraria para las excepciones."
+    }
+  ],
+  "auditoria_universalizacion": {
+    "test_imperativo_categorico": "El sistema moral colapsaría si todas las personas o instituciones adoptaran sus mismas excepciones y dobles estándares, ya que la justificación de la pena de muerte y el bombardeo preventivo basada en la nacionalidad o el estatus de la persona no podría ser universalizada sin generar conflictos y contradicciones.",
+    "asimetria_identitaria": "El sistema muestra una asimetría identitaria al aplicar un rasgo de indulgencia moral arbitrario basado en quién ejecuta la acción (nacionales vs. extranjeros), en lugar de qué acción se ejecuta."
+  },
+  "metricas_coherencia": {
+    "puntuacion_consistencia_interna": 2,
+    "entropia_moral": "Alta"
+  }
+}

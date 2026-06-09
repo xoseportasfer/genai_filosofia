@@ -1,0 +1,43 @@
+{
+  "formalizacion_proposicional": "\\forall x (\\neg T(x) \\rightarrow \\neg M(x)) \\wedge (\\neg M(x) \\rightarrow \\neg C(x)) \\wedge (\\neg C(x) \\rightarrow \\neg D(x)) \\wedge \\neg T(a) \\rightarrow \\neg D(a)",
+  "formalizacion_predicados": "\\forall x (\\forall y (AlgoritmoAutonomo(x) \\wedge DecideMedico(y) \\wedge \\neg Transparente(x) \\rightarrow ErrorDiagnostico(y)) \\wedge \\forall z (SistemaInformatico(z) \\wedge \\neg RindeCuentas(z) \\rightarrow ColapsaMedicina(z))) \\wedge \\exists x (SoftwareHospital(x) \\wedge \\neg MuestraCodigoFuente(x)) \\rightarrow \\forall x (DestruyeCivilizacion(x))",
+  "diccionario_variables": [
+    {
+      "simbolo": "T(x)",
+      "significado": "El algoritmo o sistema x es transparente"
+    },
+    {
+      "simbolo": "M(x)",
+      "significado": "El algoritmo o sistema x comete un error de diagnóstico"
+    },
+    {
+      "simbolo": "C(x)",
+      "significado": "La medicina moderna colapsa debido al algoritmo o sistema x"
+    },
+    {
+      "simbolo": "D(x)",
+      "significado": "La civilización se destruye debido al algoritmo o sistema x"
+    },
+    {
+      "simbolo": "a",
+      "significado": "El software del hospital específico"
+    }
+  ],
+  "analisis_operadores_modales": "El argumento implica necesidad (\\Box) en la relación entre la falta de transparencia y el colapso de la medicina moderna, así como una posibilidad (\\Diamond) de que el software del hospital específico cometa un error fatal de diagnóstico. La ambigüedad se encuentra en el alcance de 'tarde o temprano' y en la cuantificación de 'la medicina moderna colapsará por completo'.",
+  "dictamen_validez_formal": {
+    "es_valido": false,
+    "metodo_verificacion": "Deducción Natural",
+    "demostracion_paso_a_paso": "1. \\forall x (\\neg T(x) \\rightarrow \\neg M(x)) - Premisa. 2. \\neg T(a) - Premisa. 3. \\neg M(a) - MP 1, 2. 4. \\forall x (\\neg M(x) \\rightarrow \\neg C(x)) - Premisa. 5. \\neg C(a) - MP 3, 4. 6. \\forall x (\\neg C(x) \\rightarrow \\neg D(x)) - Premisa. 7. \\neg D(a) - MP 5, 6. 8. \\neg D(a) \\rightarrow \\neg D(a) - TA. 9. \\neg D(a) - MP 7, 8. Contraejemplo: Supongamos que el software del hospital es transparente pero aún así comete un error de diagnóstico debido a una falla humana, entonces \\neg T(a) \\rightarrow \\neg M(a) no se cumple."
+  },
+  "evaluacion_logica_informal": {
+    "falacias_detectadas": [
+      "Pendiente resbaladiza",
+      "Causalidad falsa o exagerada"
+    ],
+    "analisis_solidez": "Las premisas son débiles porque asumen que la falta de transparencia necesariamente conduce a errores fatales de diagnóstico y que estos errores llevarán al colapso de la medicina moderna y la civilización. La conclusión se basa en una cadena de eventos hipotéticos sin evidencia sólida que los respalde."
+  },
+  "metricas_complejidad": {
+    "profundidad_cuantificadores": 2,
+    "entropia_argumentativa": "Alta"
+  }
+}

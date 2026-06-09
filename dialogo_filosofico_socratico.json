@@ -1,0 +1,24 @@
+{
+  "sinopsis_filosofica": "El debate entre Sócrates y Foucault sobre la naturaleza de la justicia plantea un choque ideológico fundamental. Sócrates, desde su método socrático, busca desentrañar la verdad a través de la refutación y la búsqueda de definiciones precisas, mientras que Foucault, desde su perspectiva postestructuralista, cuestiona la existencia de verdades objetivas y la naturaleza del poder en la configuración de la justicia. A través de este diálogo, se explorará cómo la justicia se relaciona con el poder y si puede existir una justicia objetiva más allá de la ley del más fuerte.",
+  "analisis_presupuestos": {
+    "filosofo_a_estrategia": "Sócrates argumentará que la justicia tiene una naturaleza objetiva, independiente de la opinión del más fuerte, y buscará definir qué es la justicia a través de un proceso de preguntas y refutaciones que lleven a una comprensión más profunda de la verdad.",
+    "filosofo_b_estrategia": "Foucault, por otro lado, sostendrá que la justicia es una construcción social y política, determinada por las relaciones de poder y los discursos dominantes en una sociedad. Su estrategia argumentativa se centrará en desmontar la idea de una justicia objetiva, mostrando cómo las estructuras de poder configuran lo que se considera justo o injusto."
+  },
+  "guion_dialogo": [
+    {
+      "interlocutor": "Sócrates",
+      "replica": "¿No crees, Foucault, que la justicia debe ser algo más que simplemente la ley del más fuerte? Si la justicia fuera solo una cuestión de poder, entonces cualquier acción podría ser justificada si es cometida por alguien lo suficientemente poderoso. Pero esto lleva a una contradicción, ya que la justicia, en su esencia, busca proteger a los débiles y garantizar la igualdad. ¿Cómo puedes reconciliar esta idea de justicia con la noción de que es solo una construcción del poder?",
+      "recurso_dialectico_empleado": "Ironía socrática, buscando revelar la contradicción inherente en la posición de Foucault."
+    },
+    {
+      "interlocutor": "Foucault",
+      "replica": "Sócrates, tu búsqueda de una justicia objetiva y universal es precisamente lo que estoy cuestionando. La justicia no es una esencia abstracta, sino que está inmersa en las relaciones de poder y los discursos que configuran nuestra sociedad. Lo que consideramos justo o injusto es el resultado de una lucha por el poder y la influencia. La idea de una justicia objetiva es una ilusión, una forma de legitimar el poder existente. La verdadera cuestión no es qué es la justicia en sí, sino cómo se ejerce el poder en nombre de la justicia.",
+      "recurso_dialectico_empleado": "Análisis crítico del discurso, desmontando la idea de una verdad objetiva y mostrando cómo el poder configura las narrativas de justicia."
+    }
+  ],
+  "bitacora_de_progresion": {
+    "tesis_inicial": "La justicia es la ley del más fuerte.",
+    "refutacion_quiebre": "La contradicción entre la idea de justicia como protección de los débiles y la noción de que es solo una construcción del poder.",
+    "estado_final": "Aporía, reconociendo que la naturaleza de la justicia es más compleja de lo que inicialmente se pensaba, y que tanto la búsqueda de una justicia objetiva como la crítica a la construcción social del poder tienen relevancia en la comprensión de la justicia."
+  }
+}

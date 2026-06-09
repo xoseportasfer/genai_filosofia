@@ -1,0 +1,41 @@
+{
+  "diagnostico_axio_politico": {
+    "concepcion_presupuesta": "Igualitarismo de la Suerte (Dworkin) / Justicia Distributiva Crítica (Fraser)",
+    "metrica_de_distribucion_oculta": "Ingresos/Riqueza, Reconocimiento Identitario",
+    "tesis_central_diagnostico": "La propuesta busca justificar moralmente la asignación de recursos a través de la implementación de una tasa impositiva alta a las grandes fortunas herederas y corporaciones multinacionales tecnológicas, con el fin de financiar un fondo de Renta Básica Universal e Incondicional y promover la representación identitaria en las juntas directivas de las empresas. Esto se basa en la idea de que la desigualdad estructural y la pobreza pueden ser combatidas a través de la redistribución de la riqueza y la promoción de la igualdad de oportunidades. La propuesta también busca reconocer y valorar la diversidad identitaria en la sociedad, promoviendo la inclusión y la representación de todos los grupos en la toma de decisiones económicas y políticas."
+  },
+  "escrutinio_marcos_justicia": {
+    "igualitarismo_liberal_rawls": {
+      "posicionamiento": "A Favor",
+      "argumentacion_teorica": "La propuesta se alinea con el principio de diferencia de Rawls, ya que busca maximizar el bienestar de los peor situados a través de la implementación de una Renta Básica Universal e Incondicional. Además, la promoción de la representación identitaria en las juntas directivas de las empresas puede ser vista como una forma de garantizar la igualdad de oportunidades y la justicia para todos los grupos sociales."
+    },
+    "libertarismo_entitlement_nozick": {
+      "posicionamiento": "En Contra",
+      "argumentacion_teorica": "La propuesta va en contra de los principios del libertarismo de Nozick, ya que implica una redistribución forzosa de la riqueza a través de la tasa impositiva alta a las grandes fortunas herederas y corporaciones multinacionales tecnológicas. Esto puede ser visto como una violación de los derechos de propiedad y la libertad individual, ya que los individuos y las empresas no tienen control sobre cómo se utiliza su riqueza."
+    },
+    "enfoque_capacidades_sen": {
+      "posicionamiento": "A Favor",
+      "argumentacion_teorica": "La propuesta se alinea con el enfoque de capacidades de Sen, ya que busca expandir las libertades reales de los individuos a través de la implementación de una Renta Básica Universal e Incondicional y la promoción de la representación identitaria en las juntas directivas de las empresas. Esto puede permitir a los individuos desarrollar sus capacidades y alcanzar sus objetivos, independientemente de su origen o identidad."
+    },
+    "igualdad_recursos_dworkin": {
+      "posicionamiento": "A Favor",
+      "argumentacion_teorica": "La propuesta se alinea con la idea de igualdad de recursos de Dworkin, ya que busca garantizar que todos los individuos tengan acceso a los recursos necesarios para desarrollar sus capacidades y alcanzar sus objetivos. La implementación de una Renta Básica Universal e Incondicional puede ser vista como una forma de proporcionar a los individuos los recursos necesarios para vivir una vida digna y alcanzar sus objetivos."
+    },
+    "esferas_justicia_walzer": {
+      "posicionamiento": "A Favor",
+      "argumentacion_teorica": "La propuesta se alinea con la idea de justicia local y pluralista de Walzer, ya que busca garantizar que cada esfera de la vida social tenga sus propias normas y principios de justicia. La implementación de una Renta Básica Universal e Incondicional y la promoción de la representación identitaria en las juntas directivas de las empresas pueden ser vistas como formas de garantizar la justicia en las esferas económica y política."
+    },
+    "justicia_bidimensional_fraser": {
+      "posicionamiento": "A Favor",
+      "argumentacion_teorica": "La propuesta se alinea con la idea de justicia bidimensional de Fraser, ya que busca atender simultáneamente la dimensión económica (redistribución) y la dimensión cultural/estatus (reconocimiento). La implementación de una Renta Básica Universal e Incondicional puede ser vista como una forma de redistribuir la riqueza y promover la igualdad económica, mientras que la promoción de la representación identitaria en las juntas directivas de las empresas puede ser vista como una forma de reconocer y valorar la diversidad identitaria en la sociedad."
+    }
+  },
+  "implicaciones_distributivas_sistemicas": {
+    "ganadores_y_perdedores_relativos": "Los ganadores relativos de esta propuesta serían los individuos y grupos que actualmente se encuentran en situación de pobreza o desigualdad estructural, ya que la implementación de una Renta Básica Universal e Incondicional y la promoción de la representación identitaria en las juntas directivas de las empresas pueden proporcionarles los recursos y oportunidades necesarios para mejorar su situación. Los perdedores relativos serían las grandes fortunas herederas y corporaciones multinacionales tecnológicas, ya que la tasa impositiva alta puede reducir su riqueza y poder económico.",
+    "riesgo_tiranía_monopolio": "La propuesta puede generar un riesgo de tiranía o monopolio en la medida en que la implementación de una Renta Básica Universal e Incondicional y la promoción de la representación identitaria en las juntas directivas de las empresas pueden concentrar el poder y la influencia en manos del Estado o de ciertos grupos sociales, lo que puede llevar a una falta de diversidad y competencia en la economía y la sociedad."
+  },
+  "evaluacion_rigor": {
+    "coeficiente_equidad_racional": 8,
+    "el_punto_de_quiebre_justicia": "La objeción teórica más devastadora de esta propuesta es que la implementación de una tasa impositiva alta a las grandes fortunas herederas y corporaciones multinacionales tecnológicas puede llevar a una fuga de capitales y una disminución de la inversión en la economía, lo que puede tener un impacto negativo en el crecimiento económico y la creación de empleo."
+  }
+}

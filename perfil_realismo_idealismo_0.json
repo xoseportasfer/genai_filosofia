@@ -1,0 +1,32 @@
+{
+  "sinopsis_epistemica": "El autor sostiene una postura realista en cuanto a la física y las entidades científicas, pero adopta un enfoque anti-realista en relación con las matemáticas y la moral.",
+  "perfil_numerico_espectro": {
+    "realismo_metafisico": 4,
+    "realismo_cientifico": 5,
+    "realismo_moral": -4,
+    "realismo_matematico": -3
+  },
+  "desglose_por_dominios": {
+    "dominio_metafisico": {
+      "clasificacion": "Realismo Crítico",
+      "argumentos_aislados": "La existencia objetiva de las leyes de la física y las partículas subatómicas independiente de nuestros marcos conceptuales.",
+      "comparacion_estandar": "Se alinea con la visión de autores como Boyd y Psillos en cuanto al realismo científico."
+    },
+    "dominio_cientifico": {
+      "clasificacion": "Realismo Científico",
+      "argumentos_aislados": "Las partículas subatómicas como los quarks y los electrones poseen una existencia objetiva e independiente.",
+      "comparacion_estandar": "Relación con el debate contemporáneo liderado por autores como van Fraassen y Psillos."
+    },
+    "dominio_moral": {
+      "clasificacion": "Expresivismo",
+      "argumentos_aislados": "Los valores éticos son proyecciones puramente subjetivas y emocionales sobre un universo físico carente de significado intrínseco.",
+      "comparacion_estandar": "Se relaciona con el debate metaético liderado por autores como Mackie y Korsgaard."
+    },
+    "dominio_matematico": {
+      "clasificacion": "Ficcionalismo",
+      "argumentos_aislados": "Los números y los conjuntos son meras ficciones útiles inventadas por la mente humana.",
+      "comparacion_estandar": "Relación con la filosofía de la matemática de autores como Field y Brouwer."
+    }
+  },
+  "diagnostico_perfil_ontologico": "El autor presenta una ontología híbrida, siendo realista en el ámbito científico pero anti-realista en los dominios moral y matemático. Esta combinación sugiere una visión epistémica que valora la objetividad en el conocimiento científico pero reconoce la subjetividad en la moral y las matemáticas. La solidez epistémica general del autor se ve reforzada por su capacidad para distinguir entre diferentes dominios del conocimiento y aplicar enfoques ontológicos adecuados a cada uno."
+}

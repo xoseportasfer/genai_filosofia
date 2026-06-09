@@ -1,0 +1,44 @@
+{
+  "diagnostico_fundamentacion": {
+    "paradigma_predominante": "Contractualismo Político",
+    "tesis_axiologica_central": "El texto fundamenta la legitimidad de los derechos en la idea de que los individuos tienen derechos naturales inalienables que preceden a cualquier autoridad estatal. La libertad absoluta de mercado, el derecho irrestricto a la propiedad privada y la santidad de los contratos son considerados derechos fundamentales que no pueden ser limitados por el Estado. La idea subyacente es que los individuos tienen un derecho inherente a la autopropiedad y a no ser obligados a contribuir al bienestar de otros.",
+    "catalogo_derechos_identificados": [
+      "Libertad absoluta de mercado",
+      "Derecho irrestricto a la propiedad privada",
+      "Santidad de los contratos"
+    ]
+  },
+  "escrutinio_enfoques_filosoficos": {
+    "iusnaturalismo": {
+      "solidez_aplicacion": "Alta",
+      "analisis_doctrinal": "El texto se basa en la idea de derechos naturales inalienables que existen independientemente de cualquier ley positiva escrita. Esto se alinea con el enfoque iusnaturalista, que sostiene que ciertos derechos son universales y previos a cualquier autoridad estatal."
+    },
+    "dignidad_kantiana": {
+      "solidez_aplicacion": "Baja",
+      "analisis_doctrinal": "Aunque el texto enfatiza la importancia de la autopropiedad y la no instrumentalización de los individuos, no explora explícitamente la dignidad humana como un valor fundamental. La perspectiva kantiana, que enfatiza la dignidad y el respeto por la humanidad, no es un tema central en el texto."
+    },
+    "contractualismo_pacto": {
+      "solidez_aplicacion": "Alta",
+      "analisis_doctrinal": "El texto implica que los derechos individuales son el resultado de un acuerdo tácito entre los individuos y el Estado, en el que el Estado no debe interferir con los derechos naturales de los ciudadanos. Esto se alinea con el enfoque contractualista, que sostiene que los derechos y obligaciones se derivan de un acuerdo recíproco."
+    },
+    "capacidades_nussbaum_sen": {
+      "solidez_aplicacion": "Nula",
+      "analisis_doctrinal": "El texto no explora la idea de capacidades humanas básicas o el florecimiento humano como un objetivo fundamental. La perspectiva de Nussbaum y Sen, que enfatiza la importancia de garantizar las capacidades humanas básicas para el bienestar, no es relevante en este contexto."
+    },
+    "acuerdo_politico_rawls": {
+      "solidez_aplicacion": "Baja",
+      "analisis_doctrinal": "Aunque el texto menciona la idea de derechos fundamentales, no explora explícitamente la idea de un acuerdo político justo o la distribución de recursos en una sociedad justa. La perspectiva de Rawls, que enfatiza la importancia de la justicia distributiva y el acuerdo político, no es un tema central en el texto."
+    }
+  },
+  "tensiones_y_colisiones_de_derechos": [
+    {
+      "derechos_en_conflicto": "Derecho a la propiedad privada vs Derecho a la sanidad universal",
+      "descripcion_del_choque": "El texto sostiene que el Estado no debe confiscar la riqueza legítima de los ciudadanos mediante impuestos redistributivos, lo que podría limitar la capacidad del Estado para financiar programas de sanidad universal. Esto plantea una tensión entre el derecho a la propiedad privada y el derecho a la sanidad universal.",
+      "criterio_de_ponderacion_sugerido": "Principio de proporcionalidad, que sugiere que cualquier limitación a un derecho debe ser proporcionada y necesaria para lograr un objetivo legítimo."
+    }
+  ],
+  "dictamen_coherencia_global": {
+    "puntuacion_solidez_argumentativa": 6,
+    "el_vulneraculo_logico": "La debilidad argumentativa más grave es la falta de consideración de las consecuencias sociales y económicas de la implementación de los derechos absolutos a la propiedad privada y la libertad de mercado. El texto no explora explícitamente cómo se pueden reconciliar estos derechos con la necesidad de garantizar el bienestar y la justicia social en una sociedad."
+  }
+}

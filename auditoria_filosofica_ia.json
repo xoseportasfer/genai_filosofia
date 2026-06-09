@@ -1,0 +1,34 @@
+{
+  "mapeo_conceptual_tecnologico": {
+    "area_problematica": "Sesgos Algorítmicos / Privacidad y Vigilancia Masiva / Derechos de la IA / Responsabilidad Moral Automatizada",
+    "vectores_tecnofilosoficos": "El dilema altera la relación entre el ser humano y el artefacto técnico a través de la mediación tecnológica, donde la toma de decisiones se delega a sistemas opacos que perpetúan sesgos sistémicos, cuestionando la agencia moral y la responsabilidad en la toma de decisiones. Esto plantea interrogantes sobre el instrumentalismo crítico y el posthumanismo, ya que la autonomía de la IA desafía las nociones tradicionales de control y accountability. La intersección de la tecnología con la justicia y la ética subraya la necesidad de una reevaluación crítica de los marcos filosóficos que sustentan nuestra comprensión de la agencia y la moralidad en el contexto de la IA."
+  },
+  "marcos_conceptuales_aplicables": [
+    {
+      "teoria_filosofica": "Ética de la Información de Floridi",
+      "aplicacion_al_caso": "La Ética de la Información de Floridi ofrece una perspectiva valiosa para analizar el dilema, ya que enfatiza la importancia de la información y su impacto en la realidad. En este caso, la información procesada por la red neuronal y su sesgo sistémico tienen un impacto directo en la vida de las personas, afectando su libertad y dignidad. La teoría de Floridi destaca la necesidad de considerar la información como un bien fundamental que debe ser manejado de manera ética y responsable, lo que implica garantizar la transparencia, la justicia y la equidad en el procesamiento y la toma de decisiones basadas en la información."
+    },
+    {
+      "teoria_filosofica": "Tecnoética Crítica de Feenberg",
+      "aplicacion_al_caso": "La Tecnoética Crítica de Feenberg se centra en la relación entre la tecnología y la sociedad, argumentando que la tecnología no es neutral, sino que refleja y reproduce las estructuras de poder y los valores sociales. En el contexto del sistema de IA para la libertad condicional, la teoría de Feenberg sugiere que el sesgo sistémico y la opacidad del algoritmo son resultado de la incorporación de valores y prejuicios sociales en el diseño y el entrenamiento de la red neuronal. Esto subraya la necesidad de una crítica y una reevaluación de los valores y las prácticas sociales que subyacen al desarrollo y la implementación de la tecnología."
+    }
+  ],
+  "limites_de_las_teorias_clasicas": [
+    {
+      "teoria_clasica": "Utilitarismo",
+      "punto_de_colapso": "El utilitarismo colapsa ante la falta de predictibilidad y transparencia del algoritmo, ya que no se puede determinar claramente cómo se toman las decisiones o qué principios morales se aplican. La imposibilidad de evaluar el impacto de las decisiones en términos de bienestar general o felicidad hace que el utilitarismo sea inaplicable en este contexto."
+    },
+    {
+      "teoria_clasica": "Deontología Kantiana",
+      "punto_de_colapso": "La Deontología Kantiana falla al no poder otorgar estatus de agente moral al código autónomo, ya que la red neuronal no puede ser considerada un agente moral en el sentido kantiano. La falta de intencionalidad y la imposibilidad de atribuirle principios morales universales hacen que la teoría de Kant no sea directamente aplicable a la evaluación moral de la IA."
+    }
+  ],
+  "nuevas_patologias_epistemicas": {
+    "descripcion_patologia": "Brecha de responsabilidad (Responsibility Gap) y Opacidad Algorítmica (Black Box Problem)",
+    "analisis_impacto": "La brecha de responsabilidad y la opacidad algorítmica imposibilitan la atribución de culpabilidad moral, penal o civil al sistema sociotécnico. La falta de transparencia y la imposibilidad de auditar el algoritmo hacen que no se pueda determinar quién o qué es responsable de las decisiones tomadas, lo que genera un vacío de responsabilidad y accountability. Esto tiene un impacto directo en la justicia y la equidad, ya que las personas afectadas no tienen una vía de apelación racional para cuestionar las decisiones tomadas por el sistema de IA."
+  },
+  "informe_solidez": {
+    "indice_vanguardia_etica": 8,
+    "directriz_de_diseno_filosofico": "Se propone una directriz de diseño filosófico que priorice la transparencia, la explicabilidad y la justicia en el desarrollo y la implementación de sistemas de IA. Esto implica el uso de técnicas de aprendizaje explicables, la implementación de mecanismos de auditoría y control, y la incorporación de principios éticos y morales en el diseño del algoritmo. Además, se sugiere la creación de un marco regulatorio que establezca estándares claros para la evaluación y la supervisión de la IA, garantizando que los sistemas de IA sean diseñados y utilizados de manera responsable y ética."
+  }
+}

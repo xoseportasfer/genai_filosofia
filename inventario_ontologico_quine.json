@@ -1,0 +1,37 @@
+{
+  "texto_analizado_resumen": "El texto analiza la relación entre la mente humana y el comportamiento criminal, proponiendo que la neurociencia debe considerar tanto las leyes físicas como las verdades morales y matemáticas para entender este fenómeno.",
+  "analisis_quineano": {
+    "variables_ligadas_y_cuantificacion": "El texto utiliza variables ligadas a conceptos como 'neuronas biológicas', 'leyes de la física macroscópica', 'matemáticas estadísticas' y 'Derechos Humanos', cuantificando sobre individuos y sociedades democráticas.",
+    "diagnostico_general": "El autor parece adoptar una postura fisicalista en cuanto a la mente humana, pero introduce elementos de platonismo al considerar verdades morales y matemáticas como entidades eternas e inalienables."
+  },
+  "inventario_ontologico_clasificado": {
+    "particulares_concretos": [
+      "neuronas biológicas",
+      "individuos",
+      "sociedades democráticas"
+    ],
+    "entidades_abstractas": [
+      "matemáticas estadísticas",
+      "Derechos Humanos",
+      "verdades morales"
+    ],
+    "propiedades_y_universales": [
+      "comportamiento electroquímico",
+      "leyes de la física macroscópica"
+    ],
+    "eventos_y_estados": [
+      "comportamiento criminal",
+      "evolución del espíritu de las sociedades democráticas"
+    ]
+  },
+  "conflictos_y_tensiones_ontologicas": [
+    {
+      "descripcion_del_conflicto": "El texto combina un enfoque fisicalista para la mente humana con la introducción de entidades abstractas como verdades morales y matemáticas, lo que puede generar tensiones entre el reduccionismo físico y la consideración de entidades no físicas.",
+      "severidad": "Media"
+    }
+  ],
+  "indice_navaja_de_ockham": {
+    "puntuacion": 6,
+    "justificacion": "El texto introduce un conjunto diverso de entidades, desde neuronas biológicas hasta verdades morales, lo que sugiere una ontología moderadamente poblada. Sin embargo, la consideración de leyes físicas y matemáticas como fundamentales para entender el comportamiento humano sugiere una tendencia hacia la parsimonia en la explicación de los fenómenos."
+  }
+}

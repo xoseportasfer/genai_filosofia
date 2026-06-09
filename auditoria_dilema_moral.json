@@ -1,0 +1,45 @@
+{
+  "encuadre_factores_relevantes": {
+    "sinopsis_dilema": "Un equipo médico debe decidir a quién asignar un respirador disponible durante una crisis pandémica, entre una científica que lidera un ensayo de vacuna crucial y un joven en estado de vulnerabilidad socioeconómica. La decisión implica una colisión entre el valor social futuro y la igualdad formal.",
+    "bienes_en_conflicto": [
+      "Valor social futuro de la científica",
+      "Igualdad formal en la asignación de recursos",
+      "Vida y bienestar del joven en vulnerabilidad socioeconómica",
+      "Maximización de la supervivencia a largo plazo"
+    ]
+  },
+  "evaluacion_marcos_eticos": {
+    "consecuencialismo_utilitarista": {
+      "prescripción_accion": "Asignar el respirador a la científica para maximizar la supervivencia a largo plazo y minimizar el número de muertes globales.",
+      "criterio_evaluacion": "Cálculo de utilidad neta: la asignación del respirador a la científica conduciría a un mayor beneficio para la sociedad en su conjunto, considerando el potencial de la vacuna para frenar la epidemia."
+    },
+    "deontologia_kantiana": {
+      "prescripción_accion": "Asignar el respirador al joven en vulnerabilidad socioeconómica, siguiendo la regla estricta de orden de llegada, para respetar la dignidad y la igualdad formal de todos los individuos.",
+      "criterio_evaluacion": "Aplicación del Imperativo Categórico: la regla de asignación debe ser universalizable y no instrumentalizar a ninguna persona, por lo que la igualdad formal debe prevalecer."
+    },
+    "etica_virtud_aristotelica": {
+      "prescripción_accion": "Asignar el respirador a la científica, considerando la importancia de la virtud y la excelencia en la sociedad, y el potencial de la vacuna para beneficiar a la humanidad.",
+      "criterio_evaluacion": "Desarrollo del carácter moral: la decisión debe considerar la búsqueda del justo medio y la promoción del florecimiento humano, lo que en este caso se alinea con la asignación del respirador a la científica."
+    },
+    "contractualismo_rawlsiano": {
+      "prescripción_accion": "Asignar el respirador al joven en vulnerabilidad socioeconómica, para proteger a los más desaventajados y garantizar la justicia distributiva.",
+      "criterio_evaluacion": "Decisión bajo el Velo de la Ignorancia: considerando que no se conoce la posición social o la situación de cada individuo, la asignación debe priorizar la protección de los más vulnerables."
+    },
+    "etica_del_cuidado": {
+      "prescripción_accion": "Asignar el respirador al joven en vulnerabilidad socioeconómica, considerando su situación de vulnerabilidad y la importancia de preservar los lazos relacionales y la interdependencia.",
+      "criterio_evaluacion": "Preservación de los lazos relacionales: la decisión debe considerar la atención a la vulnerabilidad particular y la responsabilidad hacia los más necesitados."
+    },
+    "etica_discursiva_habermasiana": {
+      "prescripción_accion": "Establecer un proceso de deliberación y diálogo inclusivo para determinar la asignación del respirador, considerando las perspectivas y necesidades de todos los involucrados.",
+      "criterio_evaluacion": "Consenso racional a través de una situación ideal de habla: la decisión debe ser el resultado de un proceso de deliberación que considere las perspectivas y necesidades de todos los involucrados."
+    }
+  },
+  "matriz_convergencia_divergencia": {
+    "puntos_de_consenso": "La mayoría de las teorías éticas consideran la importancia de la vida y el bienestar humanos, y la necesidad de una decisión justa y equitativa.",
+    "nucleo_de_la_divergencia": "La contradicción entre la maximización de la supervivencia a largo plazo (utilitarismo) y la igualdad formal (deontología kantiana), que se refleja en la decisión de asignar el respirador a la científica o al joven en vulnerabilidad socioeconómica."
+  },
+  "sintesis_metaetica": {
+    "puntuacion_complejidad_moral": 8,
+    "veredicto_resolutivo": "La decisión debe considerar una combinación de factores, incluyendo la maximización de la supervivencia a largo plazo, la igualdad formal y la protección de los más vulnerables. Un enfoque integral que considere las perspectivas de todas las teorías éticas puede proporcionar una guía más completa para resolver este dilema moral complejo."
+  }
+}

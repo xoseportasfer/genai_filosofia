@@ -1,0 +1,39 @@
+{
+  "diagnostico_ideologico_general": "El texto analizado se inserta en una matriz ideológica marxista-socialista, con un fuerte énfasis en la abolición de los privilegios económicos y la redistribución de la riqueza. La tradición política dominante es la del socialismo revolucionario, con un enfoque en la igualdad absoluta y la soberanía popular. El texto también presenta elementos de autoritarismo, al subordinar la libertad individual a la voluntad general del Estado.",
+  "desglose_conceptos_nucleares": [
+    {
+      "concepto": "Justicia social",
+      "definicion_operativa": "La justicia social se define como la abolición radical de los privilegios económicos de las élites y la redistribución de la riqueza para lograr la igualdad absoluta de condiciones.",
+      "tradicion_politica": "Marxismo-Socialismo",
+      "matiz_especifico": "La justicia social se entiende como una cuestión de igualdad material y no solo de igualdad de oportunidades."
+    },
+    {
+      "concepto": "Libertad individual",
+      "definicion_operativa": "La libertad individual se subordina a la voluntad general del Estado, lo que implica que la libertad se entiende como una concesión del Estado y no como un derecho fundamental.",
+      "tradicion_politica": "Autoritarismo",
+      "matiz_especifico": "La libertad individual se entiende como una libertad condicionada por la voluntad del Estado y no como una libertad absoluta."
+    },
+    {
+      "concepto": "Soberanía popular",
+      "definicion_operativa": "La soberanía popular se entiende como la capacidad del pueblo unido para mandar sin ataduras ni trabas institucionales burguesas.",
+      "tradicion_politica": "Republicanismo",
+      "matiz_especifico": "La soberanía popular se entiende como una soberanía absoluta y no como una soberanía limitada por instituciones o normas."
+    }
+  ],
+  "desacuerdos_conceptuales_esenciales": [
+    {
+      "conflicto_semantico": "La tensión entre la libertad individual y la voluntad general del Estado.",
+      "analisis_de_tension": "La subordinación de la libertad individual a la voluntad general del Estado genera una tensión entre la protección de los derechos individuales y la búsqueda de la igualdad y la justicia social. Esta tensión refleja una visión incompatibilidad entre la libertad como un derecho fundamental y la libertad como una concesión del Estado.",
+      "vulnerabilidad_del_discurso": "Esta tensión debilita la fuerza argumentativa del texto, ya que la subordinación de la libertad individual a la voluntad del Estado puede ser vista como una limitación de los derechos humanos y una amenaza a la democracia."
+    },
+    {
+      "conflicto_semantico": "La relación entre la igualdad absoluta y la democracia.",
+      "analisis_de_tension": "La búsqueda de la igualdad absoluta puede generar una tensión con la democracia, ya que la igualdad absoluta puede requerir la limitación de los derechos y libertades individuales. Esta tensión refleja una visión incompatibilidad entre la igualdad como un fin en sí mismo y la democracia como un sistema de gobierno que protege los derechos y libertades individuales.",
+      "vulnerabilidad_del_discurso": "Esta tensión debilita la fuerza argumentativa del texto, ya que la búsqueda de la igualdad absoluta puede ser vista como una amenaza a la democracia y a los derechos humanos."
+    }
+  ],
+  "auditoria_de_coherencia": {
+    "puntuacion_coherencia_semantica": 4,
+    "veredicto_epistemico": "El texto utiliza la teoría política de manera inconsistente y con un sincretismo retórico e instrumental para camuflar contradicciones. La subordinación de la libertad individual a la voluntad general del Estado y la búsqueda de la igualdad absoluta generan tensiones con la democracia y los derechos humanos."
+  }
+}

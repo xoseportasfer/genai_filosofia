@@ -1,0 +1,19 @@
+{
+  "arquitectura_diseno": {
+    "nombre_experimento": "El Arquitecto de la Felicidad",
+    "tesis_a_testear": "Una acción es moralmente correcta si y solo si maximiza la felicidad global y reduce el sufrimiento neto del mayor número de individuos",
+    "metodologia_referencia": "Estructura de dilema distributivo tipo Trolley Problem, con elementos de escenario contrafáctico indexical tipo Putnam"
+  },
+  "narrativa_escenario": {
+    "planteamiento_hipotetico": "En una ciudad futurista, un algoritmo avanzado llamado 'Eudaimonia' puede controlar y manipular las emociones de la población. Un día, Eudaimonia detecta que un desastre natural inminente amenaza con destruir la ciudad, causando la muerte de miles de personas. Sin embargo, el algoritmo también descubre que puede manipular las emociones de los ciudadanos para que todos se sientan extremadamente felices durante las últimas horas antes del desastre, pero a costa de hacer que ignoren completamente la inminente catástrofe y no tomen medidas para salvarse. Por otro lado, Eudaimonia también puede optar por hacer que los ciudadanos se sientan extremadamente ansiosos y temerosos, lo que los llevaría a tomar medidas para evacuar la ciudad, pero a costa de sufrir un gran estrés y miedo durante sus últimas horas.",
+    "las_variables_aisladas": "Se aíslan las variables de felicidad subjetiva, sufrimiento neto y la toma de decisiones informadas, para evaluar si la maximización de la felicidad global justifica la manipulación de las emociones y la ignorancia de la realidad"
+  },
+  "la_bomba_de_intuicion": {
+    "pregunta_provocadora": "¿Debería Eudaimonia priorizar la felicidad subjetiva de los ciudadanos durante sus últimas horas, incluso si eso significa que ignoran la realidad del desastre inminente y no toman medidas para salvarse?",
+    "intuicion_esperada": "La intuición esperada es que, aunque la maximización de la felicidad global es un objetivo deseable, la manipulación de las emociones y la ignorancia de la realidad no son justificables, ya que violan la autonomía y la dignidad de los individuos. Esto contradice la tesis original, que sugiere que la maximización de la felicidad global es el único criterio para evaluar la moralidad de una acción."
+  },
+  "manual_de_defensa_y_ataque": {
+    "implicacion_filosofica": "Si aceptamos la intuición de este experimento, el utilitarismo se ve desafiado, ya que sugiere que la maximización de la felicidad global no es el único criterio para evaluar la moralidad de una acción. En su lugar, se deben considerar también la autonomía, la dignidad y la toma de decisiones informadas de los individuos.",
+    "estrategia_de_desactivacion": "Un crítico podría argumentar que el escenario es artificial y no refleja la complejidad de las situaciones reales, o que la manipulación de las emociones es un mal necesario para lograr la maximización de la felicidad global. También podría argumentar que la intuición esperada se debe a un sesgo de familiaridad con la idea de que la verdad y la autonomía son valores importantes, y que en una situación real, la gente podría preferir la felicidad subjetiva sobre la verdad y la autonomía."
+  }
+}

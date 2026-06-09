@@ -1,0 +1,30 @@
+{
+  "tesis_analizada": "La postura analizada sostiene que solo el momento presente tiene existencia real y verdadera, mientras que el pasado es un recuerdo y el futuro es un abanico indeterminado de posibilidades.",
+  "clasificacion_ontologica_temporal": {
+    "posicion_principal": "Presentismo",
+    "justificacion_clasificacion": "La postura se alinea con el presentismo porque enfatiza la existencia real y exclusiva del presente, descartando la realidad del pasado y el futuro. Esto se debe a que solo el presente es considerado como verdaderamente existente, mientras que el pasado y el futuro son vistos como meras sombras o posibilidades."
+  },
+  "escrutinio_mctaggart": {
+    "enfoque_serie_a": "La postura maneja la Serie A asumiendo que el presente es la única realidad y que el pasado y el futuro son categorías que se relacionan con el presente de manera dinámica. El tiempo fluye en la medida en que el presente se mueve hacia el futuro, convirtiendo posibilidades en realidades.",
+    "enfoque_serie_b": "La postura implícitamente acepta la Serie B al reconocer relaciones de 'antes de' y 'después de', pero estas relaciones son vistas como derivadas de la experiencia del presente y no como propiedades fundamentales del tiempo en sí mismo.",
+    "respuesta_a_la_paradoja": "La postura intenta evadir la Paradoja de McTaggart al enfatizar la realidad del presente y la irrealidad del pasado y el futuro. Sin embargo, puede ser criticada por no proporcionar una solución clara a la paradoja, ya que la distinción entre el presente, el pasado y el futuro sigue siendo problemática."
+  },
+  "compatibilidad_con_la_fisica_moderna": {
+    "relatividad_especial": "La postura presentista puede ser incompatible con la relatividad especial en la medida en que implica una noción de simultaneidad absoluta, lo que contradice la idea de que la simultaneidad es relativa en la teoría de la relatividad de Einstein.",
+    "estatus_compatibilidad": "Parcialmente Incompatible"
+  },
+  "ramificaciones_mecanicas_y_existenciales": {
+    "causalidad": "La causalidad se transmite a través de la secuencia de presentes, donde cada presente es el resultado de causas anteriores y a su vez se convierte en la causa de efectos futuros. La libertad humana se ejerce en el presente, donde las decisiones y acciones tienen consecuencias en el futuro.",
+    "libre_albedrio": "La postura sugiere un futuro abierto indeterminista, donde las decisiones humanas tienen un impacto real en la configuración del futuro. Esto implica que el destino no está predeterminado, sino que se crea a través de las elecciones y acciones presentes."
+  },
+  "informe_tensiones_filosoficas": [
+    {
+      "nucleo_de_la_tension": "El problema del anclaje de la verdad para el presentismo, es decir, cómo se puede justificar la verdad de afirmaciones sobre el pasado y el futuro si solo el presente es real.",
+      "gravedad_teorica": "Crítica"
+    },
+    {
+      "nucleo_de_la_tension": "La ilusión del fluir temporal, ya que si solo el presente es real, entonces el flujo del tiempo puede ser visto como una ilusión subjetiva más que una característica objetiva del universo.",
+      "gravedad_teorica": "Moderada"
+    }
+  ]
+}
